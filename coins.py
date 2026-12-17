@@ -68,6 +68,9 @@ COINS = [
          years="1971-1976", grams=24.59, fineness=0.40, face=1.00, group="Dollars",
          ident="Only the 40% silver collector Eisenhower dollars contain silver: the S-mint uncirculated coins sold in blue packs and the S-mint silver proofs sold in brown boxes. An S mint mark or proof finish alone does not mean silver, because the Mint also struck copper-nickel clad S-mint proofs, including every Ike in the regular proof sets from 1973 through 1978. Ikes from circulation are copper-nickel with no silver."),
     # ---- Canadian silver coins
+    dict(slug="canadian-silver-quarter", name="Canadian Silver Quarter (1920-1967)", short="Canadian 80% silver quarter", metal="silver",
+         years="1920-1967", grams=5.8319, fineness=0.80, face=None, group="Canadian silver coins",
+         ident="Canadian 25 cent pieces dated 1920 through 1966 are 80% silver and weigh 5.83 grams. 1967 quarters were struck in both 80% and 50% silver, and 1968 quarters in both 50% silver and nickel. The versions look alike, so test a 1967 or 1968 quarter before counting it as 80%. A 50% silver quarter holds about 0.0937 oz of silver, a little under two thirds of the 80% coin valued here. Canadian quarters dated 1969 and later from circulation have no silver."),
     dict(slug="canadian-silver-dollar", name="Canadian Silver Dollar (1935-1967)", short="Canadian silver dollar", metal="silver",
          years="1935-1967", grams=23.3276, fineness=0.80, face=None, group="Canadian silver coins",
          ident="Canadian circulating dollars dated 1935 through 1967 are 80% silver. Canadian dollars dated 1968 and later are nickel with no silver, apart from special collector issues."),

@@ -389,7 +389,8 @@ def write_help_index():
                  "double-eagle": ["double eagle", "$20", "saint", "gaudens"], "gold-eagle-10": ["$10", "10 dollar gold"],
                  "half-eagle": ["half eagle", "$5", "5 dollar gold"], "quarter-eagle": ["quarter eagle", "$2.50"],
                  "morgan-dollar": ["morgan", "dollar"], "peace-dollar": ["peace", "dollar"],
-                 "kennedy-half-40": ["kennedy", "40%"], "kennedy-half-1964": ["kennedy"]}
+                 "kennedy-half-40": ["kennedy", "40%"],
+                 "canadian-silver-quarter": ["canada", "canadian", "80%", "caribou", "25 cents"], "kennedy-half-1964": ["kennedy"]}
         k |= set(extra.get(c["slug"], []))
         coins.append({"u": f"/coins/{c['slug']}/", "t": c["name"], "d": f"{c['short']} melt value, specs and how to tell ({c['years']}).", "k": sorted(k)})
     pages = [{"u": u, "t": t, "d": d, "k": k} for u, t, d, k in HELP_PAGES]
